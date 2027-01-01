@@ -1,13 +1,16 @@
 import type { MetadataRoute } from "next";
 
-export default function robots(): MetadataRoute.Robots {
-    const baseUrl = "https://your-domain.com";
+export const dynamic = "force-static";
 
-    return {
-        rules: {
-            userAgent: "*",
-            allow: "/",
-        },
-        sitemap: `${baseUrl}/sitemap.xml`,
-    };
+const baseUrl =
+  "https://e-s2ra.github.io/erbil-airport-website";
+
+export default function robots(): MetadataRoute.Robots {
+  return {
+    rules: {
+      userAgent: "*",
+      allow: "/",
+    },
+    sitemap: `${baseUrl}/sitemap.xml`,
+  };
 }
