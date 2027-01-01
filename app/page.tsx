@@ -1,3 +1,5 @@
+
+import Link from "next/link";
 import SiteHeader from "./components/SiteHeader";
 import SiteFooter from "./components/SiteFooter";
 
@@ -26,7 +28,6 @@ export default function Home() {
             Welcome to Kurdistan
           </p>
 
-          {/* Main Page Heading */}
           <h1 className="max-w-3xl text-3xl font-bold leading-tight sm:text-5xl lg:text-6xl">
             Your Journey
             <span className="block text-amber-400">
@@ -40,19 +41,19 @@ export default function Home() {
           </p>
 
           <div className="mt-10 flex flex-wrap gap-4">
-            <a
+            <Link
               href="/flights"
               className="rounded-lg bg-amber-400 px-7 py-3 font-semibold text-slate-950 transition hover:bg-amber-300"
             >
               Explore Flights
-            </a>
+            </Link>
 
-            <a
+            <Link
               href="/services"
               className="rounded-lg border border-white/40 px-7 py-3 font-semibold text-white transition hover:bg-white/10"
             >
               Our Services
-            </a>
+            </Link>
           </div>
         </div>
       </section>
@@ -89,12 +90,12 @@ export default function Home() {
                 Check departure information and prepare for your upcoming flight.
               </p>
 
-              <a
+              <Link
                 href="/flights"
                 className="mt-7 inline-block font-semibold text-amber-600 transition hover:text-amber-700"
               >
                 View Departures →
-              </a>
+              </Link>
             </div>
 
             {/* Arrivals Card */}
@@ -111,12 +112,12 @@ export default function Home() {
                 Find arrival information and check the status of incoming flights.
               </p>
 
-              <a
+              <Link
                 href="/flights"
                 className="mt-7 inline-block font-semibold text-blue-600 transition hover:text-blue-700"
               >
                 View Arrivals →
-              </a>
+              </Link>
             </div>
           </div>
         </div>
@@ -152,12 +153,12 @@ export default function Home() {
                 Convenient parking options for passengers and visitors.
               </p>
 
-              <a
+              <Link
                 href="/services"
                 className="mt-6 inline-block font-semibold text-amber-600"
               >
                 Learn More →
-              </a>
+              </Link>
             </div>
 
             {/* Restaurants */}
@@ -172,12 +173,12 @@ export default function Home() {
                 Enjoy a variety of food, drinks and refreshments.
               </p>
 
-              <a
+              <Link
                 href="/services"
                 className="mt-6 inline-block font-semibold text-amber-600"
               >
                 Learn More →
-              </a>
+              </Link>
             </div>
 
             {/* Passenger Assistance */}
@@ -192,12 +193,12 @@ export default function Home() {
                 Helpful support to make your airport journey easier.
               </p>
 
-              <a
+              <Link
                 href="/services"
                 className="mt-6 inline-block font-semibold text-amber-600"
               >
                 Learn More →
-              </a>
+              </Link>
             </div>
           </div>
         </div>
