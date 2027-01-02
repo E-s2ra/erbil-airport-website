@@ -37,6 +37,15 @@ export default function ContactForm() {
         form.reset();
     }
 
+    const inputStyle = {
+        color: "#000000",
+        WebkitTextFillColor: "#000000",
+        backgroundColor: "#ffffff",
+    } as const;
+
+    const inputClass =
+        "w-full rounded-lg border border-slate-300 bg-white px-4 py-3 !text-black placeholder:!text-slate-500 outline-none transition focus:border-amber-500 focus:!text-black";
+
     return (
         <div className="rounded-2xl bg-white p-8 shadow-sm">
             <h2 className="text-2xl font-bold text-slate-900">
@@ -53,7 +62,8 @@ export default function ContactForm() {
                         name="name"
                         type="text"
                         placeholder="Enter your name"
-                        className="w-full rounded-lg border border-slate-300 px-4 py-3 text-black placeholder:text-slate-400 outline-none transition focus:border-amber-500"
+                        style={inputStyle}
+                        className={inputClass}
                     />
                 </div>
 
@@ -65,7 +75,8 @@ export default function ContactForm() {
                         name="email"
                         type="email"
                         placeholder="Enter your email"
-                        className="w-full rounded-lg border border-slate-300 px-4 py-3 text-black placeholder:text-slate-400 outline-none transition focus:border-amber-500"
+                        style={inputStyle}
+                        className={inputClass}
                     />
                 </div>
 
@@ -77,7 +88,8 @@ export default function ContactForm() {
                         name="subject"
                         type="text"
                         placeholder="Message subject"
-                        className="w-full rounded-lg border border-slate-300 px-4 py-3 text-black placeholder:text-slate-400 outline-none transition focus:border-amber-500"
+                        style={inputStyle}
+                        className={inputClass}
                     />
                 </div>
 
@@ -89,7 +101,8 @@ export default function ContactForm() {
                         name="message"
                         rows={5}
                         placeholder="Write your message..."
-                        className="w-full resize-none rounded-lg border border-slate-300 px-4 py-3 text-black placeholder:text-slate-400 outline-none transition focus:border-amber-500"
+                        style={inputStyle}
+                        className={`${inputClass} resize-none`}
                     />
                 </div>
 
@@ -97,10 +110,11 @@ export default function ContactForm() {
                     <p
                         role="status"
                         aria-live="polite"
-                        className={`rounded-lg px-4 py-3 text-sm font-semibold ${isSuccess
+                        className={`rounded-lg px-4 py-3 text-sm font-semibold ${
+                            isSuccess
                                 ? "bg-green-100 text-green-800"
                                 : "bg-red-100 text-red-700"
-                            }`}
+                        }`}
                     >
                         {message}
                     </p>
