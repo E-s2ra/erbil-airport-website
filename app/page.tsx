@@ -1,5 +1,13 @@
 
 import Link from "next/link";
+import {
+  PlaneTakeoff,
+  PlaneLanding,
+  ParkingCircle,
+  Utensils,
+  Luggage,
+} from "lucide-react";
+
 import SiteHeader from "./components/SiteHeader";
 import SiteFooter from "./components/SiteFooter";
 
@@ -78,8 +86,8 @@ export default function Home() {
           <div className="grid gap-6 md:grid-cols-2">
             {/* Departures Card */}
             <div className="rounded-2xl bg-white p-8 shadow-sm transition hover:shadow-lg">
-              <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-xl bg-amber-100 text-3xl">
-                ✈️
+              <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-xl bg-amber-100 text-amber-600">
+                <PlaneTakeoff size={32} strokeWidth={1.8} aria-hidden="true" />
               </div>
 
               <h3 className="text-2xl font-bold text-slate-900">
@@ -100,8 +108,8 @@ export default function Home() {
 
             {/* Arrivals Card */}
             <div className="rounded-2xl bg-white p-8 shadow-sm transition hover:shadow-lg">
-              <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-xl bg-blue-100 text-3xl">
-                🛬
+              <div className="mb-6 flex h-14 w-14 items-center justify-center rounded-xl bg-blue-100 text-blue-600">
+                <PlaneLanding size={32} strokeWidth={1.8} aria-hidden="true" />
               </div>
 
               <h3 className="text-2xl font-bold text-slate-900">
@@ -143,7 +151,9 @@ export default function Home() {
           <div className="grid gap-7 sm:grid-cols-2 lg:grid-cols-3">
             {/* Parking */}
             <div className="rounded-2xl border border-slate-200 p-8 transition hover:-translate-y-1 hover:shadow-lg">
-              <div className="mb-5 text-4xl">🅿️</div>
+              <div className="mb-5 text-amber-600">
+                <ParkingCircle size={36} strokeWidth={1.8} aria-hidden="true" />
+              </div>
 
               <h3 className="text-xl font-bold text-slate-900">
                 Parking
@@ -163,7 +173,9 @@ export default function Home() {
 
             {/* Restaurants */}
             <div className="rounded-2xl border border-slate-200 p-8 transition hover:-translate-y-1 hover:shadow-lg">
-              <div className="mb-5 text-4xl">🍽️</div>
+              <div className="mb-5 text-amber-600">
+                <Utensils size={36} strokeWidth={1.8} aria-hidden="true" />
+              </div>
 
               <h3 className="text-xl font-bold text-slate-900">
                 Restaurants & Cafes
@@ -183,7 +195,9 @@ export default function Home() {
 
             {/* Passenger Assistance */}
             <div className="rounded-2xl border border-slate-200 p-8 transition hover:-translate-y-1 hover:shadow-lg">
-              <div className="mb-5 text-4xl">🧳</div>
+              <div className="mb-5 text-amber-600">
+                <Luggage size={36} strokeWidth={1.8} aria-hidden="true" />
+              </div>
 
               <h3 className="text-xl font-bold text-slate-900">
                 Passenger Assistance

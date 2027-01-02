@@ -4,6 +4,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
+import { Menu, X } from "lucide-react";
 
 const BASE_PATH = "/erbil-airport-website";
 
@@ -47,21 +48,24 @@ export default function SiteHeader() {
                 {/* Mobile Menu Button */}
                 <button
                     onClick={() => setMenuOpen(!menuOpen)}
-                    className="text-3xl text-white sm:hidden"
-                    aria-label="Toggle navigation menu"
+                    className="text-white transition-colors hover:text-amber-400 sm:hidden"
+                    aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"}
                     aria-expanded={menuOpen}
                     aria-controls="main-navigation"
                 >
-                    {menuOpen ? "✕" : "☰"}
+                    {menuOpen ? (
+                        <X size={28} strokeWidth={2} aria-hidden="true" />
+                    ) : (
+                        <Menu size={28} strokeWidth={2} aria-hidden="true" />
+                    )}
                 </button>
             </div>
 
             {/* Navigation */}
             <nav
                 id="main-navigation"
-                className={`${
-                    menuOpen ? "flex" : "hidden"
-                } w-full flex-col gap-5 sm:flex sm:w-auto sm:flex-row sm:items-center sm:gap-8`}
+                className={`${menuOpen ? "flex" : "hidden"
+                    } w-full flex-col gap-5 sm:flex sm:w-auto sm:flex-row sm:items-center sm:gap-8`}
             >
                 {links.map((link) => {
                     const linkPath =
@@ -75,11 +79,10 @@ export default function SiteHeader() {
                             href={link.href}
                             onClick={() => setMenuOpen(false)}
                             aria-current={isActive ? "page" : undefined}
-                            className={`text-sm transition-colors ${
-                                isActive
+                            className={`text-sm transition-colors ${isActive
                                     ? "font-bold text-amber-400"
                                     : "text-slate-300 hover:text-amber-400"
-                            }`}
+                                }`}
                         >
                             {link.name}
                         </Link>

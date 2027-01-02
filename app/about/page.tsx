@@ -1,11 +1,15 @@
+
 import SiteFooter from "../components/SiteFooter";
 import SiteHeader from "../components/SiteHeader";
+import { Handshake, ShieldCheck, Globe2 } from "lucide-react";
 import type { Metadata } from "next";
+
 export const metadata: Metadata = {
     title: "About Us",
     description:
         "Learn about Erbil International Airport, its role in connecting Kurdistan with the world, and its commitment to hospitality, safety and connectivity.",
 };
+
 export default function AboutPage() {
     return (
         <main className="min-h-screen bg-white">
@@ -80,30 +84,42 @@ export default function AboutPage() {
                     <div className="grid gap-7 md:grid-cols-3">
 
                         <div className="rounded-2xl bg-white p-8">
-                            <div className="mb-5 text-4xl">🤝</div>
+                            <div className="mb-5 text-amber-600">
+                                <Handshake size={38} strokeWidth={1.7} aria-hidden="true" />
+                            </div>
+
                             <h3 className="text-xl font-bold text-slate-900">
                                 Hospitality
                             </h3>
+
                             <p className="mt-3 leading-7 text-slate-600">
                                 Creating a welcoming experience for every traveler.
                             </p>
                         </div>
 
                         <div className="rounded-2xl bg-white p-8">
-                            <div className="mb-5 text-4xl">🛡️</div>
+                            <div className="mb-5 text-amber-600">
+                                <ShieldCheck size={38} strokeWidth={1.7} aria-hidden="true" />
+                            </div>
+
                             <h3 className="text-xl font-bold text-slate-900">
                                 Safety
                             </h3>
+
                             <p className="mt-3 leading-7 text-slate-600">
                                 Making passenger safety an important priority.
                             </p>
                         </div>
 
                         <div className="rounded-2xl bg-white p-8">
-                            <div className="mb-5 text-4xl">🌍</div>
+                            <div className="mb-5 text-amber-600">
+                                <Globe2 size={38} strokeWidth={1.7} aria-hidden="true" />
+                            </div>
+
                             <h3 className="text-xl font-bold text-slate-900">
                                 Connectivity
                             </h3>
+
                             <p className="mt-3 leading-7 text-slate-600">
                                 Connecting people and destinations around the world.
                             </p>

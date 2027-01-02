@@ -2,6 +2,7 @@
 "use client";
 
 import { useState } from "react";
+import { SearchX } from "lucide-react";
 import SiteHeader from "../components/SiteHeader";
 import SiteFooter from "../components/SiteFooter";
 
@@ -225,7 +226,13 @@ export default function FlightsPage() {
                             ))
                         ) : (
                             <div className="rounded-2xl bg-white px-6 py-16 text-center shadow-sm">
-                                <div className="text-4xl">🔍</div>
+                                <div className="mb-4 flex justify-center text-slate-400">
+                                    <SearchX
+                                        size={44}
+                                        strokeWidth={1.6}
+                                        aria-hidden="true"
+                                    />
+                                </div>
 
                                 <h3 className="mt-4 text-xl font-bold text-slate-900">
                                     No Flights Found
